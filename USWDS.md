@@ -1,1 +1,1 @@
-[USWDS](https://github.com/uswds/uswds.wiki.git)Welcome to the repository wiki!
+[USWDS](https://designsystem.digital.gov/)Welcome to the repository wiki!
